@@ -1,6 +1,7 @@
 import java.util.Scanner;
 public class Sum{
   public static void main (String[]args){
+    System.out.print("enter the number:");
      Scanner sc = new Scanner(System.in);
      int n = sc.nextInt();
      int sum=0;
